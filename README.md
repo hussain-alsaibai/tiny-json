@@ -11,7 +11,8 @@ Agents deal with messy JSON from LLMs and APIs all day. You need to extract fiel
 ## 📦 Install
 
 ```bash
-pip install tiny-json
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-json.git
 ```
 
 Or just copy `tiny_json.py` into your project - it has **zero dependencies**.
